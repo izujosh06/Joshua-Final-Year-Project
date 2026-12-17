@@ -1,6 +1,3 @@
-model,train_acc,test_acc,gap,f1,status
-Logistic Regression,99.99,100.0,-0.01,100.0,OK
-Gradient Boosting,99.99,100.0,-0.01,100.0,OK
-Random Forest,99.79,99.88,-0.1,99.88,OK
-Decision Tree,99.29,99.31,-0.02,99.3,OK
-Naive Bayes,96.41,96.88,-0.46,96.92,OK
+version https://git-lfs.github.com/spec/v1
+oid sha256:a494bbf224f391cb734a5f558b0dbf9525135a3c1ff827a1ccf06797405c95e5
+size 256
