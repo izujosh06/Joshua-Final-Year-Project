@@ -1,0 +1,6 @@
+model,train_acc,test_acc,gap,f1,status
+Logistic Regression,100.0,100.0,0.0,100.0,OK
+Random Forest,99.9,99.97,-0.07,99.97,OK
+Gradient Boosting,99.99,99.97,0.01,99.97,OK
+Decision Tree,99.63,99.74,-0.1,99.74,OK
+Naive Bayes,97.44,97.35,0.09,97.48,OK

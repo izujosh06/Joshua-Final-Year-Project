@@ -1,0 +1,9 @@
+model,accuracy,precision,recall,f1_score
+Gradient Boosting,78.86,78.99,78.86,78.92
+Logistic Regression,78.69,78.39,78.69,78.53
+AdaBoost,77.5,77.9,77.5,77.69
+Support Vector Machine,77.58,77.39,77.58,77.48
+Random Forest,77.22,75.76,77.22,76.19
+Naive Bayes,74.78,76.87,74.78,75.57
+Decision Tree,73.14,73.2,73.14,73.17
+K-Nearest Neighbors,60.61,58.64,60.61,59.37
